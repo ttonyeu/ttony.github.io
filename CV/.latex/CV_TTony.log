@@ -1,16 +1,16 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.8.26)  30 NOV 2026 15:45
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.8.10)  21 DEC 2026 03:09
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**/home/ttony/Dokumente/Uni/ttony.github.io/CV/CV_TTony.tex
-(/home/ttony/Dokumente/Uni/ttony.github.io/CV/CV_TTony.tex
+**/home/thomas/Dokumente/Uni/ttony.github.io/CV/CV_TTony.tex
+(/home/thomas/Dokumente/Uni/ttony.github.io/CV/CV_TTony.tex
 LaTeX2e <2026-06-01>
-L3 programming layer <2026-08-10>
+L3 programming layer <2026-07-20>
 (/usr/local/texlive/2026/texmf-dist/tex/latex/latex-lab/documentmetadata-support.ltx (/usr/local/texlive/2026/texmf-dist/tex/latex/pdfmanagement/pdfmanagement-init.sty
 Package: pdfmanagement-init 2026-05-26 v0.97c LaTeX PDF management bundle
  (/usr/local/texlive/2026/texmf-dist/tex/latex/tagpdf/tagpdf-base.sty
-Package: tagpdf-base 2026-08-21 v1.0e part of tagpdf - provide base, no-op versions of the user commands 
+Package: tagpdf-base 2026-07-25 v1.0d part of tagpdf - provide base, no-op versions of the user commands 
 \c@g__tag_MCID_abs_int=\count276
 \c@g__tag_struct_abs_int=\count277
 ) (/usr/local/texlive/2026/texmf-dist/tex/latex/pdfmanagement/pdfmanagement.ltx
@@ -22,8 +22,8 @@ File: pdfmanagement.ltx 2026-05-26 v0.97c PDF management code
 \l_pdfoutline_open_int=\count282
 \g__pdfoutline_id_int=\count283
 \g__pdfoutline_current_level_int=\count284
-))) (/usr/local/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
-File: l3backend-pdftex.def 2026-08-10 L3 backend support: PDF output (pdfTeX)
+))) (/usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2026-07-20 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count285
 ) (/usr/local/texlive/2026/texmf-dist/tex/latex/pdfmanagement/l3backend-testphase-pdftex.def
 File: l3backend-pdf-pdftex.def 2026-05-26 v0.97c LaTeX PDF management bundle backend support: PDF output (pdfTeX)
@@ -35,7 +35,7 @@ File: l3backend-pdf-pdftex.def 2026-05-26 v0.97c LaTeX PDF management bundle bac
 ) (/usr/local/texlive/2026/texmf-dist/tex/latex/latex-lab/latex-lab-testphase-latest.sty
 Package: latex-lab-testphase-latest 2026-05-02 v0.1g latex-lab modules
  (/usr/local/texlive/2026/texmf-dist/tex/latex/tagpdf/tagpdf.sty
-Package: tagpdf 2026-08-21 v1.0e  LaTeX kernel code for PDF tagging 
+Package: tagpdf 2026-07-25 v1.0d  LaTeX kernel code for PDF tagging 
 \l__tag_tmpa_int=\count289
 \l__tag_tmpa_box=\box55
 \l__tag_tmpb_box=\box56
@@ -43,7 +43,7 @@ Package: tagpdf 2026-08-21 v1.0e  LaTeX kernel code for PDF tagging
 \g__tag_unique_cnt_int=\count291
 \l__tag_tag_stop_int=\count292
  (/usr/local/texlive/2026/texmf-dist/tex/latex/tagpdf/tagpdf-mc-code-generic.sty
-Package: tagpdf-mc-code-generic 2026-08-21 v1.0e part of tagpdf - code related to marking chunks - generic mode
+Package: tagpdf-mc-code-generic 2026-07-25 v1.0d part of tagpdf - code related to marking chunks - generic mode
 \g__tag_mc_marks=\marks4
 )
 \g__tag_tree_id_pad_int=\count293
@@ -324,7 +324,7 @@ LaTeX Info: Redefining \addtolength on input line 87.
 \calc@Ccount=\count323
 \calc@Cskip=\skip81
 ) (/usr/local/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty (/usr/local/texlive/2026/texmf-dist/tex/latex/l3kernel/expl3.sty
-Package: expl3 2026-08-10 L3 programming layer (loader) 
+Package: expl3 2026-07-20 L3 programming layer (loader) 
 )
 Package: xparse 2025-10-09 L3 Experimental document command parser
 ) (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/microtype.sty
@@ -375,7 +375,7 @@ Package: inputenc 2024/02/08 v1.3d Input encoding file
 \inpenc@prehook=\toks22
 \inpenc@posthook=\toks23
 ) (/usr/local/texlive/2026/texmf-dist/tex/generic/babel/babel.sty
-Package: babel 2026/08/21 v26.11 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+Package: babel 2026/08/08 v26.10 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
 \babel@savecnt=\count332
 LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2105.
 LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2107.
@@ -394,7 +394,7 @@ Package babel Info: Metadata: 'en-US' requested, 'en-US' provided.
 (babel)             Passing 'american' to babel.
  (/usr/local/texlive/2026/texmf-dist/tex/generic/babel/locale/en/babel-usenglish.tex) (/usr/local/texlive/2026/texmf-dist/tex/generic/babel/locale/en/babel-american.tex)
 Package babel Info: Importing font and identification data for 'USenglish'
-(babel)             from babel-en-US.ini. Reported on input line 4460.
+(babel)             from babel-en-US.ini. Reported on input line 4426.
  (/usr/local/texlive/2026/texmf-dist/tex/generic/babel-english/USenglish.ldf
 Language: USenglish 2017/06/06 v3.3r English support from the babel system
  (/usr/local/texlive/2026/texmf-dist/tex/generic/babel-english/english.ldf
@@ -407,7 +407,7 @@ Package babel Info: Hyphen rules for 'newzealand' set to \l@ukenglish
 (babel)             (\language22). Reported on input line 108.
 ))
 Package babel Info: Importing font and identification data for 'american'
-(babel)             from babel-en-US.ini. Reported on input line 4460.
+(babel)             from babel-en-US.ini. Reported on input line 4426.
  (/usr/local/texlive/2026/texmf-dist/tex/generic/babel-english/american.ldf
 Language: american 2017/06/06 v3.3r English support from the babel system
  (/usr/local/texlive/2026/texmf-dist/tex/generic/babel-english/english.ldf
@@ -745,7 +745,7 @@ File: dt-american.def 2013/09/10
 \dt@a=\toks45
 \dt@b=\toks46
 ) (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/biblatex.sty
-Package: biblatex 2026/08/13 v3.22 programmable bibliographies (PK/MW)
+Package: biblatex 2025/07/10 v3.21 programmable bibliographies (PK/MW)
  (/usr/local/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
 Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
  (/usr/local/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty
@@ -827,7 +827,7 @@ File: logreq.def 2010/08/04 v1.0 logreq spec v1.0
 Package biblatex Info: Trying to load biblatex default data model...
 Package biblatex Info: ... file 'blx-dm.def' found.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/blx-dm.def
-File: blx-dm.def 2026/08/13 v3.22 biblatex datamodel (PK/MW)
+File: blx-dm.def 2025/07/10 v3.21 biblatex datamodel (PK/MW)
 )
 Package biblatex Info: Trying to load biblatex custom data model...
 Package biblatex Info: ... file 'biblatex-dm.cfg' not found.
@@ -916,12 +916,12 @@ Package biblatex Info: ... file 'biblatex-dm.cfg' not found.
 Package biblatex Info: Trying to load compatibility code...
 Package biblatex Info: ... file 'blx-compat.def' found.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/blx-compat.def
-File: blx-compat.def 2026/08/13 v3.22 biblatex compatibility (PK/MW)
+File: blx-compat.def 2025/07/10 v3.21 biblatex compatibility (PK/MW)
 )
 Package biblatex Info: Trying to load generic definitions...
 Package biblatex Info: ... file 'biblatex.def' found.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/biblatex.def
-File: biblatex.def 2026/08/13 v3.22 biblatex compatibility (PK/MW)
+File: biblatex.def 2025/07/10 v3.21 biblatex compatibility (PK/MW)
 \c@textcitecount=\count500
 \c@textcitetotal=\count501
 \c@textcitemaxnames=\count502
@@ -939,18 +939,18 @@ File: biblatex.def 2026/08/13 v3.22 biblatex compatibility (PK/MW)
 Package biblatex Info: Trying to load bibliography style 'numeric'...
 Package biblatex Info: ... file 'numeric.bbx' found.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/bbx/numeric.bbx
-File: numeric.bbx 2026/08/13 v3.22 biblatex bibliography style (PK/MW)
+File: numeric.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
 Package biblatex Info: Trying to load bibliography style 'standard'...
 Package biblatex Info: ... file 'standard.bbx' found.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/bbx/standard.bbx
-File: standard.bbx 2026/08/13 v3.22 biblatex bibliography style (PK/MW)
+File: standard.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
 \c@bbx:relatedcount=\count509
 \c@bbx:relatedtotal=\count510
 ))
 Package biblatex Info: Trying to load citation style 'numeric'...
 Package biblatex Info: ... file 'numeric.cbx' found.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/cbx/numeric.cbx
-File: numeric.cbx 2026/08/13 v3.22 biblatex citation style (PK/MW)
+File: numeric.cbx 2025/07/10 v3.21 biblatex citation style (PK/MW)
 Package biblatex Info: Redefining '\cite'.
 Package biblatex Info: Redefining '\parencite'.
 Package biblatex Info: Redefining '\footcite'.
@@ -971,11 +971,11 @@ File: biblatex.cfg
 Package biblatex Info: Input encoding 'utf8' detected.
 Package biblatex Info: Document encoding is UTF8 ....
 Package biblatex Info: ... and expl3
-(biblatex)             2026-08-10 L3 programming layer (loader) 
+(biblatex)             2026-07-20 L3 programming layer (loader) 
 (biblatex)             is new enough (at least 2020/04/06),
 (biblatex)             setting 'casechanger=expl3'.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/blx-case-expl3.sty
-Package: blx-case-expl3 2026/08/13 v3.22 expl3 case changing code for biblatex
+Package: blx-case-expl3 2025/07/10 v3.21 expl3 case changing code for biblatex
 )) (/usr/local/texlive/2026/texmf-dist/tex/latex/moderncv/moderncvstylebanking.sty
 Package: moderncvstylebanking 2026-06-24 v2.6.1 modern curriculum vitae and letter style scheme: banking
  (/usr/local/texlive/2026/texmf-dist/tex/latex/tex-gyre/tgpagella.sty
@@ -989,11 +989,11 @@ moderncv: academicons requires XeTeX/LuaTeX to work. Using alternatives.
 (/usr/local/texlive/2026/texmf-dist/tex/latex/moderncv/moderncviconsawesome.sty
 Package: moderncviconsawesome 2026-06-24 v2.6.1 modern curriculum vitae icons: awesome
  (/usr/local/texlive/2026/texmf-dist/tex/latex/fontawesome6/fontawesome6.sty
-Package: fontawesome6 2026/08/10 v6.7.2-4 Font Awesome 6
+Package: fontawesome6 2025/09/16 v6.7.2-3 Font Awesome 6
  (/usr/local/texlive/2026/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty
 Package: l3keys2e 2025-10-09 LaTeX2e option processing using LaTeX3 keys
 ) (/usr/local/texlive/2026/texmf-dist/tex/latex/fontawesome6/fontawesome6-generic-helper.sty
-Package: fontawesome6-generic-helper 2026/08/10 v6.7.2-4 non-uTeX helper for fontawesome6
+Package: fontawesome6-generic-helper 2025/09/16 v6.7.2-3 non-uTeX helper for fontawesome6
  (/usr/local/texlive/2026/texmf-dist/tex/latex/fontawesome6/fontawesome6-mapping.def))) (/usr/local/texlive/2026/texmf-dist/tex/latex/moderncv/moderncvcolors.sty
 Package: moderncvcolors 2026-06-24 v2.6.1 modern curriculum vitae and letter base colors
 )) (/usr/local/texlive/2026/texmf-dist/tex/latex/moderncv/moderncviconstikz.sty
@@ -1235,6 +1235,10 @@ Package hyperref Warning: Value '\pdfpagemode ' is invalid for key
 (hyperref)                An empty value removes the setting.
 
 
+Package biblatex Warning: Patching footnotes failed.
+(biblatex)                Footnote detection will not work.
+
+
 Package biblatex Warning: 'babel/polyglossia' detected but 'csquotes' missing.
 (biblatex)                Loading 'csquotes' recommended.
 
@@ -1243,30 +1247,30 @@ Package biblatex Warning: 'babel/polyglossia' detected but 'csquotes' missing.
 (.latex/CV_TTony.aux)
 \openout1 = `CV_TTony.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 242.
-LaTeX Font Info:    ... okay on input line 242.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 242.
-LaTeX Font Info:    ... okay on input line 242.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 242.
-LaTeX Font Info:    ... okay on input line 242.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 242.
-LaTeX Font Info:    ... okay on input line 242.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 242.
-LaTeX Font Info:    ... okay on input line 242.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 242.
-LaTeX Font Info:    ... okay on input line 242.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 242.
-LaTeX Font Info:    ... okay on input line 242.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 242.
-LaTeX Font Info:    ... okay on input line 242.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 242.
-LaTeX Font Info:    ... okay on input line 242.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 243.
+LaTeX Font Info:    ... okay on input line 243.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 243.
+LaTeX Font Info:    ... okay on input line 243.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 243.
+LaTeX Font Info:    ... okay on input line 243.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 243.
+LaTeX Font Info:    ... okay on input line 243.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 243.
+LaTeX Font Info:    ... okay on input line 243.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 243.
+LaTeX Font Info:    ... okay on input line 243.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 243.
+LaTeX Font Info:    ... okay on input line 243.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 243.
+LaTeX Font Info:    ... okay on input line 243.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 243.
+LaTeX Font Info:    ... okay on input line 243.
 
 Info: mathml file CV_TTony-mathml does not exist
 Info: reading mathml file CV_TTony-luamml-mathml
 (.latex/CV_TTony-luamml-mathml.html)
 Info: Activating mathml support
-LaTeX Font Info:    Trying to load font information for T1+lmss on input line 242.
+LaTeX Font Info:    Trying to load font information for T1+lmss on input line 243.
 (/usr/local/texlive/2026/texmf-dist/tex/latex/lm/t1lmss.fd
 File: t1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 ) (/usr/local/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
@@ -1288,13 +1292,13 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 48
  (/usr/local/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 ))
-LaTeX Info: Redefining \microtypecontext on input line 242.
-Package microtype Info: Applying patch `item' on input line 242.
-Package microtype Info: Applying patch `toc' on input line 242.
-Package microtype Info: Applying patch `eqnum' on input line 242.
-Package microtype Info: Applying patch `footnote' on input line 242.
-Package microtype Info: Applying patch `verbatim' on input line 242.
-LaTeX Info: Redefining \microtypesetup on input line 242.
+LaTeX Info: Redefining \microtypecontext on input line 243.
+Package microtype Info: Applying patch `item' on input line 243.
+Package microtype Info: Applying patch `toc' on input line 243.
+Package microtype Info: Applying patch `eqnum' on input line 243.
+Package microtype Info: Applying patch `footnote' on input line 243.
+Package microtype Info: Applying patch `verbatim' on input line 243.
+LaTeX Info: Redefining \microtypesetup on input line 243.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -1317,38 +1321,38 @@ Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
 Package biblatex Info: Trying to load language 'american'...
 Package biblatex Info: ... file 'american.lbx' found.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/lbx/american.lbx
-File: american.lbx 2026/08/13 v3.22 biblatex localization (PK/MW)
+File: american.lbx 2025/07/10 v3.21 biblatex localization (PK/MW)
 Package biblatex Info: Trying to load language 'english'...
 Package biblatex Info: ... file 'english.lbx' found.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/lbx/english.lbx
-File: english.lbx 2026/08/13 v3.22 biblatex localization (PK/MW)
+File: english.lbx 2025/07/10 v3.21 biblatex localization (PK/MW)
 )
 Package biblatex Info: Trying to load language 'english'...
 Package biblatex Info: ... file 'english.lbx' found.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/lbx/english.lbx
-File: english.lbx 2026/08/13 v3.22 biblatex localization (PK/MW)
+File: english.lbx 2025/07/10 v3.21 biblatex localization (PK/MW)
 ))
 Package biblatex Info: Trying to load language 'USenglish'...
 Package biblatex Info: ... file 'USenglish.lbx' found.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/lbx/USenglish.lbx
-File: USenglish.lbx 2026/08/13 v3.22 biblatex localization (PK/MW)
+File: USenglish.lbx 2025/07/10 v3.21 biblatex localization (PK/MW)
 Package biblatex Info: Trying to load language 'american'...
 Package biblatex Info: ... file 'american.lbx' found.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/lbx/american.lbx
-File: american.lbx 2026/08/13 v3.22 biblatex localization (PK/MW)
+File: american.lbx 2025/07/10 v3.21 biblatex localization (PK/MW)
 Package biblatex Info: Trying to load language 'english'...
 Package biblatex Info: ... file 'english.lbx' found.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/lbx/english.lbx
-File: english.lbx 2026/08/13 v3.22 biblatex localization (PK/MW)
+File: english.lbx 2025/07/10 v3.21 biblatex localization (PK/MW)
 ))
 Package biblatex Info: Trying to load language 'american'...
 Package biblatex Info: ... file 'american.lbx' found.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/lbx/american.lbx
-File: american.lbx 2026/08/13 v3.22 biblatex localization (PK/MW)
+File: american.lbx 2025/07/10 v3.21 biblatex localization (PK/MW)
 Package biblatex Info: Trying to load language 'english'...
 Package biblatex Info: ... file 'english.lbx' found.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/lbx/english.lbx
-File: english.lbx 2026/08/13 v3.22 biblatex localization (PK/MW)
+File: english.lbx 2025/07/10 v3.21 biblatex localization (PK/MW)
 )))
 Package biblatex Info: Input encoding 'utf8' detected.
 Package biblatex Info: Automatic encoding selection.
@@ -1358,8 +1362,8 @@ Package biblatex Info: Automatic encoding selection.
 Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file 'CV_TTony.bbl' found.
  (.latex/CV_TTony.bbl)
-Package biblatex Info: Reference section=0 on input line 242.
-Package biblatex Info: Reference segment=0 on input line 242.
+Package biblatex Info: Reference section=0 on input line 243.
+Package biblatex Info: Reference segment=0 on input line 243.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -1395,99 +1399,99 @@ Package biblatex Info: Reference segment=0 on input line 242.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-Package hyperref Info: Link coloring ON on input line 242.
+Package hyperref Info: Link coloring ON on input line 243.
 \pagenumberwidth=\skip145
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <10> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 242.
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 243.
 Package babel Info: Main language set to 'american'.
 LaTeX Font Info:    Font shape `T1/lmss/b/n' in size <20.74> not available
-(Font)              Font shape `T1/lmss/bx/n' tried instead on input line 258.
-LaTeX Font Info:    Trying to load font information for U+fontawesome6brands1 on input line 258.
+(Font)              Font shape `T1/lmss/bx/n' tried instead on input line 259.
+LaTeX Font Info:    Trying to load font information for U+fontawesome6brands1 on input line 259.
 (/usr/local/texlive/2026/texmf-dist/tex/latex/fontawesome6/ufontawesome6brands1.fd)
 LaTeX Font Info:    Font shape `U/fontawesome6brands1/solid/n' in size <9> not available
-(Font)              Font shape `U/fontawesome6brands1/regular/n' tried instead on input line 258.
-LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 258.
+(Font)              Font shape `U/fontawesome6brands1/regular/n' tried instead on input line 259.
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 259.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/lm/ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 ) (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman (RS)
 )
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 258.
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 259.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/lm/omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 258.
+LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 259.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/lm/omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 258.
+LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 259.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/lm/omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 258.
+(Font)              <10> on input line 259.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 258.
+(Font)              <7> on input line 259.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 258.
+(Font)              <5> on input line 259.
 LaTeX Font Info:    Font shape `T1/lmss/b/n' in size <12> not available
-(Font)              Font shape `T1/lmss/bx/n' tried instead on input line 266.
-LaTeX Font Info:    Trying to load font information for U+fontawesome6free0 on input line 373.
+(Font)              Font shape `T1/lmss/bx/n' tried instead on input line 267.
+LaTeX Font Info:    Trying to load font information for U+fontawesome6free0 on input line 374.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/fontawesome6/ufontawesome6free0.fd) [1
 
-{/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/fontawesome6/fa6free1_regular.enc}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/fontawesome6/fa6free1_solid.enc}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/fontawesome6/fa6brands1.enc}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/fontawesome6/fa6free0_solid.enc}]
+{/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/fontawesome6/fa6free1.enc}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/fontawesome6/fa6brands1.enc}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/fontawesome6/fa6free0.enc}]
 
 LaTeX Font Warning: Font shape `T1/lmss/sb/n' undefined
-(Font)              using `T1/lmss/b/n' instead on input line 570.
+(Font)              using `T1/lmss/b/n' instead on input line 571.
 
 LaTeX Font Info:    Font shape `T1/lmss/b/n' in size <10> not available
-(Font)              Font shape `T1/lmss/bx/n' tried instead on input line 570.
+(Font)              Font shape `T1/lmss/bx/n' tried instead on input line 571.
 
-Underfull \hbox (badness 10000) detected at line 570
+Underfull \hbox (badness 10000) detected at line 571
 \T1/lmss/m/n/7 .
  []
 
 
 LaTeX Font Warning: Font shape `T1/lmss/sb/n' undefined
-(Font)              using `T1/lmss/b/n' instead on input line 578.
+(Font)              using `T1/lmss/b/n' instead on input line 579.
 
 
-Underfull \hbox (badness 10000) detected at line 578
+Underfull \hbox (badness 10000) detected at line 579
 \T1/lmss/m/n/7 .
  []
 
 
 LaTeX Font Warning: Font shape `T1/lmss/sb/n' undefined
-(Font)              using `T1/lmss/b/n' instead on input line 593.
+(Font)              using `T1/lmss/b/n' instead on input line 594.
 
 
-Underfull \hbox (badness 10000) detected at line 593
+Underfull \hbox (badness 10000) detected at line 594
 \T1/lmss/m/n/7 .
  []
 
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <9> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 650.
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 651.
 
 LaTeX Font Warning: Font shape `T1/lmss/sb/n' undefined
-(Font)              using `T1/lmss/b/n' instead on input line 670.
+(Font)              using `T1/lmss/b/n' instead on input line 671.
 
 
-Underfull \hbox (badness 10000) detected at line 674
+Underfull \hbox (badness 10000) detected at line 675
 \T1/lmss/m/n/7 .
  []
 
-LaTeX Font Info:    Trying to load font information for T1+lmr on input line 670.
+LaTeX Font Info:    Trying to load font information for T1+lmr on input line 671.
 (/usr/local/texlive/2026/texmf-dist/tex/latex/lm/t1lmr.fd
 File: t1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 
 LaTeX Font Warning: Font shape `T1/lmss/m/sc' in size <10> not available
-(Font)              Font shape `T1/lmr/m/sc' tried instead on input line 670.
+(Font)              Font shape `T1/lmr/m/sc' tried instead on input line 671.
 
 Package microtype Info: Character `029' is missing
 (microtype)             in font `T1/lmr/m/sc/10'.
 (microtype)             Ignoring protrusion settings for this character.
-LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 670.
+LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 671.
 (/usr/local/texlive/2026/texmf-dist/tex/latex/lm/t1lmtt.fd
 File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
@@ -1498,35 +1502,35 @@ Package microtype Info: Loading generic protrusion settings for font family
  [2]
 
 LaTeX Font Warning: Font shape `T1/lmss/sb/n' undefined
-(Font)              using `T1/lmss/b/n' instead on input line 676.
+(Font)              using `T1/lmss/b/n' instead on input line 677.
 
 
-Underfull \hbox (badness 10000) detected at line 680
+Underfull \hbox (badness 10000) detected at line 681
 \T1/lmss/m/n/7 .
  []
 
 
 LaTeX Font Warning: Font shape `T1/lmss/sb/n' undefined
-(Font)              using `T1/lmss/b/n' instead on input line 682.
+(Font)              using `T1/lmss/b/n' instead on input line 683.
 
 
-Underfull \hbox (badness 10000) detected at line 686
+Underfull \hbox (badness 10000) detected at line 687
 \T1/lmss/m/n/7 .
  []
 
 
 LaTeX Font Warning: Font shape `T1/lmss/sb/n' undefined
-(Font)              using `T1/lmss/b/n' instead on input line 688.
+(Font)              using `T1/lmss/b/n' instead on input line 689.
 
 
-Underfull \hbox (badness 10000) detected at line 692
+Underfull \hbox (badness 10000) detected at line 693
 \T1/lmss/m/n/7 .
  []
 
 [3]<<latex-list-css.html>><<latex-align-css.html>> (.latex/CV_TTony.aux)
  ***********
 LaTeX2e <2026-06-01>
-L3 programming layer <2026-08-10>
+L3 programming layer <2026-07-20>
  ***********
 
 MathML statistic
@@ -1538,8 +1542,8 @@ MathML statistic
 ==> 0 MathML AF attached
 
 Package tagpdf Info: Finalizing the tagging structure:
-(tagpdf)             Writing out ~612 structure objects
-(tagpdf)             with ~349 'MC' leaf nodes.
+(tagpdf)             Writing out ~619 structure objects
+(tagpdf)             with ~355 'MC' leaf nodes.
 (tagpdf)             Be patient if there are lots of objects!
 
 Package tagpdf Info: writing ParentTree
@@ -1554,18 +1558,18 @@ Package logreq Info: Writing requests to 'CV_TTony.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 49509 strings out of 467099
- 1080152 string characters out of 5408259
- 2053664 words of memory out of 5000000
- 77952 multiletter control sequences out of 15000+600000
- 705526 words of font info for 109 fonts, out of 8000000 for 9000
+ 49383 strings out of 467159
+ 1075337 string characters out of 5409224
+ 2056082 words of memory out of 5000000
+ 77762 multiletter control sequences out of 15000+600000
+ 705528 words of font info for 109 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 92i,11n,94p,1230b,1855s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 92i,11n,94p,1231b,1855s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/fontawesome6/FontAwesome6Brands-Regular.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/fontawesome6/FontAwesome6Free-Regular.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/fontawesome6/FontAwesome6Free-Solid.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmcsc10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmss10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmss17.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmss8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmssbx10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsso10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/pdftex/pdftexspace.pfb>
-Output written on .latex/CV_TTony.pdf (3 pages, 254534 bytes).
+Output written on .latex/CV_TTony.pdf (3 pages, 255314 bytes).
 PDF statistics:
- 963 PDF objects out of 1000 (max. 8388607)
- 901 compressed objects within 10 object streams
- 37 named destinations out of 1000 (max. 500000)
- 28045 words of extra memory for PDF output out of 29859 (max. 10000000)
+ 975 PDF objects out of 1000 (max. 8388607)
+ 913 compressed objects within 10 object streams
+ 39 named destinations out of 1000 (max. 500000)
+ 28077 words of extra memory for PDF output out of 29859 (max. 10000000)
 

@@ -1,8 +1,8 @@
-PWD /home/ttony/Dokumente/Uni/ttony.github.io/CV
+PWD /home/thomas/Dokumente/Uni/ttony.github.io/CV
 INPUT /usr/local/texlive/2026/texmf.cnf
 INPUT /usr/local/texlive/2026/texmf-dist/web2c/texmf.cnf
 INPUT /usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt
-INPUT /home/ttony/Dokumente/Uni/ttony.github.io/CV/CV_TTony.tex
+INPUT /home/thomas/Dokumente/Uni/ttony.github.io/CV/CV_TTony.tex
 OUTPUT .latex/CV_TTony.log
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/latex-lab/documentmetadata-support.ltx
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/latex-lab/documentmetadata-support.ltx
@@ -17,8 +17,8 @@ INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/pdfmanagement/pdfmanagement.l
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr10.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr10.tfm
-INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
-INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
+INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/pdfmanagement/l3backend-testphase-pdftex.def
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/pdfmanagement/l3backend-testphase-pdftex.def
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/latex-lab/latex-lab-testphase-latest.sty
@@ -679,10 +679,9 @@ INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/fontawesome6/fa6free0s
 INPUT /usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/pdftex/pdftexspace.tfm
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/fontawesome6/fa6free1_regular.enc
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/fontawesome6/fa6free1_solid.enc
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/fontawesome6/fa6free1.enc
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/fontawesome6/fa6brands1.enc
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/fontawesome6/fa6free0_solid.enc
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/fontawesome6/fa6free0.enc
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/lm/ec-lmssbx10.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/lm/ec-lmss8.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/lm/ec-lmsso9.tfm
