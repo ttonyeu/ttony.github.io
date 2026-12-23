@@ -1,15 +1,15 @@
 [0] Config.pm:328> INFO - This is Biber 2.21
 [0] Config.pm:331> INFO - Logfile is '.latex/CV_TTony.blg'
-[100] biber:342> INFO - === Mon Dec 21, 2026, 03:09:42
-[119] Biber.pm:421> INFO - Reading '.latex/CV_TTony.bcf'
-[209] Biber.pm:999> INFO - Using all citekeys in bib section 0
-[226] Biber.pm:4487> INFO - Processing section 0
-[237] Biber.pm:4678> INFO - Looking for bibtex file 'literatur-cv.bib' for section 0
-[238] bibtex.pm:1713> INFO - LaTeX decoding ...
-[253] bibtex.pm:1519> INFO - Found BibTeX data source 'literatur-cv.bib'
-[349] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
-[349] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[349] Biber.pm:4307> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'en-US'
-[349] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
-[361] bbl.pm:676> INFO - Writing '.latex/CV_TTony.bbl' with encoding 'UTF-8'
-[367] bbl.pm:779> INFO - Output to .latex/CV_TTony.bbl
+[124] biber:342> INFO - === Wed Dec 23, 2026, 09:34:51
+[145] Biber.pm:421> INFO - Reading '.latex/CV_TTony.bcf'
+[242] Biber.pm:999> INFO - Using all citekeys in bib section 0
+[259] Biber.pm:4487> INFO - Processing section 0
+[271] Biber.pm:4678> INFO - Looking for bibtex file 'literatur-cv.bib' for section 0
+[272] bibtex.pm:1713> INFO - LaTeX decoding ...
+[290] bibtex.pm:1519> INFO - Found BibTeX data source 'literatur-cv.bib'
+[404] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[404] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[404] Biber.pm:4307> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'en-US'
+[404] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[417] bbl.pm:676> INFO - Writing '.latex/CV_TTony.bbl' with encoding 'UTF-8'
+[423] bbl.pm:779> INFO - Output to .latex/CV_TTony.bbl

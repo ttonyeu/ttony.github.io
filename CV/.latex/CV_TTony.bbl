@@ -19,6 +19,66 @@
 
 \refsection{0}
   \datalist[entry]{none/global//global/global/global}
+    \entry{T10}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=52bb7ea896f396e3b70e3829a74da0bc}{%
+           family={Tony},
+           familyi={T\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{52bb7ea896f396e3b70e3829a74da0bc}
+      \strng{fullhash}{52bb7ea896f396e3b70e3829a74da0bc}
+      \strng{fullhashraw}{52bb7ea896f396e3b70e3829a74da0bc}
+      \strng{bibnamehash}{52bb7ea896f396e3b70e3829a74da0bc}
+      \strng{authorbibnamehash}{52bb7ea896f396e3b70e3829a74da0bc}
+      \strng{authornamehash}{52bb7ea896f396e3b70e3829a74da0bc}
+      \strng{authorfullhash}{52bb7ea896f396e3b70e3829a74da0bc}
+      \strng{authorfullhashraw}{52bb7ea896f396e3b70e3829a74da0bc}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{title}{Scalar curvature rigidity for KO-bands}
+      \field{year}{2026}
+      \true{nocite}
+      \verb{eprint}
+      \verb 2612.37234
+      \endverb
+      \keyw{preprint}
+    \endentry
+    \entry{T9}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=52bb7ea896f396e3b70e3829a74da0bc}{%
+           family={Tony},
+           familyi={T\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{52bb7ea896f396e3b70e3829a74da0bc}
+      \strng{fullhash}{52bb7ea896f396e3b70e3829a74da0bc}
+      \strng{fullhashraw}{52bb7ea896f396e3b70e3829a74da0bc}
+      \strng{bibnamehash}{52bb7ea896f396e3b70e3829a74da0bc}
+      \strng{authorbibnamehash}{52bb7ea896f396e3b70e3829a74da0bc}
+      \strng{authornamehash}{52bb7ea896f396e3b70e3829a74da0bc}
+      \strng{authorfullhash}{52bb7ea896f396e3b70e3829a74da0bc}
+      \strng{authorfullhashraw}{52bb7ea896f396e3b70e3829a74da0bc}
+      \field{extraname}{2}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{title}{Boundary value problems for first-order differential operators on bundles of Hilbert {$C^*$}-modules}
+      \field{year}{2026}
+      \true{nocite}
+      \verb{eprint}
+      \verb 2612.37188
+      \endverb
+      \keyw{preprint}
+    \endentry
     \entry{T8}{misc}{}{}
       \name{author}{4}{}{%
         {{hash=7e3cf2d11b963883546dfc8e2582aa96}{%
@@ -50,11 +110,10 @@
       \strng{authornamehash}{565fed061394a03febc8c6724bfdc4ff}
       \strng{authorfullhash}{0d72fed5ac840829d3c90adf5fcb8c00}
       \strng{authorfullhashraw}{0d72fed5ac840829d3c90adf5fcb8c00}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{eprintclass}{math.DG}
       \field{eprinttype}{arXiv}
       \field{title}{Scalar curvature rigidity for compact symmetric spaces}
       \field{year}{2026}
@@ -83,9 +142,9 @@
       \strng{authornamehash}{52bb7ea896f396e3b70e3829a74da0bc}
       \strng{authorfullhash}{52bb7ea896f396e3b70e3829a74da0bc}
       \strng{authorfullhashraw}{52bb7ea896f396e3b70e3829a74da0bc}
-      \field{extraname}{1}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extraname}{3}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Scalar Curvature Comparison Geometry and Higher Index Theory}
@@ -118,11 +177,10 @@
       \strng{authornamehash}{7302d3f4689421276090dff786780583}
       \strng{authorfullhash}{7302d3f4689421276090dff786780583}
       \strng{authorfullhashraw}{7302d3f4689421276090dff786780583}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{eprintclass}{math.DG}
       \field{eprinttype}{arXiv}
       \field{title}{Scalar-rigid submersions are Riemannian products}
       \field{year}{2026}
@@ -174,9 +232,9 @@
       \strng{editornamehash}{d3768b4fc3abfe1c32bfd3fc12ac5f54}
       \strng{editorfullhash}{4167973d47f689967ea321d24ff2557a}
       \strng{editorfullhashraw}{4167973d47f689967ea321d24ff2557a}
-      \field{extraname}{2}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{extraname}{4}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{Oberwolfach Report No. 30/2025}
@@ -204,12 +262,11 @@
       \strng{authornamehash}{52bb7ea896f396e3b70e3829a74da0bc}
       \strng{authorfullhash}{52bb7ea896f396e3b70e3829a74da0bc}
       \strng{authorfullhashraw}{52bb7ea896f396e3b70e3829a74da0bc}
-      \field{extraname}{3}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{extraname}{5}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{eprintclass}{math.DG}
       \field{eprinttype}{arXiv}
       \field{journaltitle}{SIGMA Symmetry Integrability Geom. Methods Appl.}
       \field{month}{8}
@@ -240,12 +297,11 @@
       \strng{authornamehash}{52bb7ea896f396e3b70e3829a74da0bc}
       \strng{authorfullhash}{52bb7ea896f396e3b70e3829a74da0bc}
       \strng{authorfullhashraw}{52bb7ea896f396e3b70e3829a74da0bc}
-      \field{extraname}{4}
-      \field{sortinit}{7}
-      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{extraname}{6}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{eprintclass}{math.DG}
       \field{eprinttype}{arXiv}
       \field{issn}{0022-1236}
       \field{journaltitle}{Journal of Functional Analysis}
@@ -282,9 +338,9 @@
       \strng{authornamehash}{52bb7ea896f396e3b70e3829a74da0bc}
       \strng{authorfullhash}{52bb7ea896f396e3b70e3829a74da0bc}
       \strng{authorfullhashraw}{52bb7ea896f396e3b70e3829a74da0bc}
-      \field{extraname}{5}
-      \field{sortinit}{8}
-      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{extraname}{7}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://ttony.eu/documents/thesis-master.pdf}}
@@ -310,9 +366,9 @@
       \strng{authornamehash}{52bb7ea896f396e3b70e3829a74da0bc}
       \strng{authorfullhash}{52bb7ea896f396e3b70e3829a74da0bc}
       \strng{authorfullhashraw}{52bb7ea896f396e3b70e3829a74da0bc}
-      \field{extraname}{6}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{extraname}{8}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://ttony.eu/documents/thesis-state-exam.pdf}}

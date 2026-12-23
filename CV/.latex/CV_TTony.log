@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.8.10)  21 DEC 2026 03:09
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.8.10)  23 DEC 2026 09:34
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1509,6 +1509,7 @@ Underfull \hbox (badness 10000) detected at line 681
 \T1/lmss/m/n/7 .
  []
 
+WARNING: mathml missing for hash 7C885D3EE86F1BD25A6AD1258E649BE1
 
 LaTeX Font Warning: Font shape `T1/lmss/sb/n' undefined
 (Font)              using `T1/lmss/b/n' instead on input line 683.
@@ -1527,7 +1528,7 @@ Underfull \hbox (badness 10000) detected at line 693
 \T1/lmss/m/n/7 .
  []
 
-[3]<<latex-list-css.html>><<latex-align-css.html>> (.latex/CV_TTony.aux)
+[3{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc}]<<latex-list-css.html>><<latex-align-css.html>> (.latex/CV_TTony.aux)
  ***********
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-07-20>
@@ -1537,13 +1538,13 @@ MathML statistic
 ================
 ==> 0 MathML fragments read
 ==> 0 different MathML fragments
-==> 0 math fragments found
+==> 1 math fragments found
 ==> 0 fitting MathML AF found
 ==> 0 MathML AF attached
 
 Package tagpdf Info: Finalizing the tagging structure:
-(tagpdf)             Writing out ~619 structure objects
-(tagpdf)             with ~355 'MC' leaf nodes.
+(tagpdf)             Writing out ~634 structure objects
+(tagpdf)             with ~369 'MC' leaf nodes.
 (tagpdf)             Be patient if there are lots of objects!
 
 Package tagpdf Info: writing ParentTree
@@ -1558,18 +1559,18 @@ Package logreq Info: Writing requests to 'CV_TTony.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 49383 strings out of 467159
- 1075337 string characters out of 5409224
- 2056082 words of memory out of 5000000
- 77762 multiletter control sequences out of 15000+600000
- 705528 words of font info for 109 fonts, out of 8000000 for 9000
+ 49504 strings out of 467159
+ 1078561 string characters out of 5409224
+ 2065219 words of memory out of 5000000
+ 77883 multiletter control sequences out of 15000+600000
+ 704953 words of font info for 104 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  92i,11n,94p,1231b,1855s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/local/texlive/2026/texmf-dist/fonts/type1/public/fontawesome6/FontAwesome6Brands-Regular.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/fontawesome6/FontAwesome6Free-Regular.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/fontawesome6/FontAwesome6Free-Solid.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmcsc10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmss10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmss17.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmss8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmssbx10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsso10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/pdftex/pdftexspace.pfb>
-Output written on .latex/CV_TTony.pdf (3 pages, 255314 bytes).
+</usr/local/texlive/2026/texmf-dist/fonts/type1/public/fontawesome6/FontAwesome6Brands-Regular.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/fontawesome6/FontAwesome6Free-Regular.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/fontawesome6/FontAwesome6Free-Solid.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmcsc10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmss10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmss17.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmss8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmssbx10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsso10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/pdftex/pdftexspace.pfb>
+Output written on .latex/CV_TTony.pdf (3 pages, 264377 bytes).
 PDF statistics:
- 975 PDF objects out of 1000 (max. 8388607)
- 913 compressed objects within 10 object streams
- 39 named destinations out of 1000 (max. 500000)
- 28077 words of extra memory for PDF output out of 29859 (max. 10000000)
+ 1017 PDF objects out of 1200 (max. 8388607)
+ 950 compressed objects within 10 object streams
+ 43 named destinations out of 1000 (max. 500000)
+ 28153 words of extra memory for PDF output out of 29859 (max. 10000000)
 

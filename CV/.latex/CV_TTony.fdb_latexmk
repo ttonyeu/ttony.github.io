@@ -1,21 +1,23 @@
 # Fdb version 4
-["biber .latex/CV_TTony"] 1797844181.51536 ".latex/CV_TTony.bcf" ".latex/CV_TTony.bbl" ".latex/CV_TTony" 1797844195.85911 0
-  ".latex/CV_TTony.bcf" 1797844195.62163 107817 c576a7bd00d6346396573e02b23cdc4b "pdflatex"
-  "literatur-cv.bib" 1797844024.87367 3127 14439d6392d107215f0c8697c4740c41 ""
+["biber .latex/CV_TTony"] 1798040089.25747 ".latex/CV_TTony.bcf" ".latex/CV_TTony.bbl" ".latex/CV_TTony" 1798040104.41756 0
+  ".latex/CV_TTony.bcf" 1798040104.18918 107817 c576a7bd00d6346396573e02b23cdc4b "pdflatex"
+  "literatur-cv.bib" 1798040088.8547 3659 bdc243c6fbfc49dddd6ac8f7358f3042 ""
   (generated)
   ".latex/CV_TTony.bbl"
   ".latex/CV_TTony.blg"
   (rewritten before read)
-["pdflatex"] 1797844189.53276 "/home/thomas/Dokumente/Uni/ttony.github.io/CV/CV_TTony.tex" ".latex/CV_TTony.pdf" "CV_TTony" 1797844195.85956 0
+["pdflatex"] 1798040098.32511 "/home/thomas/Dokumente/Uni/ttony.github.io/CV/CV_TTony.tex" ".latex/CV_TTony.pdf" "CV_TTony" 1798040104.41797 0
   ".latex/CV_TTony-luamml-mathml.html" 1797843897.38681 69 dff1a319608c64dd7f0cf226884b2c1d ""
-  ".latex/CV_TTony.aux" 1797844195.27464 36338 821a1de79a389a7f49dff3710f1a36b7 "pdflatex"
-  ".latex/CV_TTony.bbl" 1797844183.16297 12627 44e37cee8d6d2e394ebef5ca8045676f "biber .latex/CV_TTony"
-  ".latex/CV_TTony.run.xml" 1797844195.62379 2400 4bbbe336cd771da252d3dd6a824ab9ef "pdflatex"
+  ".latex/CV_TTony.aux" 1798040103.8412 37737 dcf46878b13d141d484c25f0dd93f870 "pdflatex"
+  ".latex/CV_TTony.bbl" 1798040091.41046 14850 52b69c795b01cfd76289ea45f09679fc "biber .latex/CV_TTony"
+  ".latex/CV_TTony.run.xml" 1798040104.1916 2400 4bbbe336cd771da252d3dd6a824ab9ef "pdflatex"
   "/home/thomas/Dokumente/Uni/ttony.github.io/CV/CV_TTony.tex" 1797844174.42773 16980 1e2452b94fafb91675e246e7a8b8a7ea ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/fontawesome6/fa6brands1.enc" 1746389010 2689 47bc09928c611585699e3663ab5bdaa1 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/fontawesome6/fa6free0.enc" 1746389010 3559 5aaf551db22d90c460e83326f476f5c4 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/fontawesome6/fa6free1.enc" 1746389010 3397 26707aca1c94039c601bbbe9ca0bfcd2 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc" 1254269338 2375 baa924870cfb487815765f9094cf3728 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc" 1202520719 2405 5dcf2c1b967ee25cc46c58cd52244aed ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc" 1202520719 2840 216e6e45ad352e2456e1149f28885bee ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecrm1000.tfm" 1136768653 3584 adb004a0c8e7c46ee66cad73671f37b4 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr10.tfm" 1136768653 1296 45809c5a464d5f32c8f98ba97c1bb47f ""
@@ -49,11 +51,13 @@
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/fontawesome6/FontAwesome6Free-Regular.pfb" 1746389010 132676 14c15f3bdb3f1f03b81134a1c94fd798 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/fontawesome6/FontAwesome6Free-Solid.pfb" 1746389010 788118 42993b417cfafc16de2dce0c4aee17ad ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmcsc10.pfb" 1255129361 116427 4a5b1ccaa7cce719091920a86b58608d ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi10.pfb" 1254269338 30388 702fae6a5f0e6e9c48a1d872b442ffcf ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmss10.pfb" 1255129361 97408 f595704ec2a07246c2d6f7b602587452 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmss17.pfb" 1255129361 97155 77b0a2ea02ee9c950117adae5f41f9c9 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmss8.pfb" 1255129361 94400 e33ecfb646a9f148e2e53da01a9168fe ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmssbx10.pfb" 1255129361 119663 e82fa1a58f98ccd89bdbd77311ac9cf1 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsso10.pfb" 1255129361 108953 1f7b36ba493bc956ac3c5eab8852ab76 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy7.pfb" 1254269338 27941 d1f5d03f61a46c3fcc3a2ba904ddda52 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt10.pfb" 1255129361 113227 1010e11451afc2822c95dae77c390042 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/pdftex/pdftexspace.pfb" 1676244491 3126 3c8acc92ad9013899c53ad949ee2a305 ""
   "/usr/local/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii" 1461363279 71627 94eb9990bed73c364d7f53f960cc8c5b ""
